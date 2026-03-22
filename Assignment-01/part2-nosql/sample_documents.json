@@ -1,0 +1,34 @@
+([
+	{
+		'product_id':'P001',
+		'product_name':'Laptop',
+		'category':'Electronics',
+		'unit_price':55000,
+		'warranty':{
+			'period':12,
+			'from':'Lenovo'
+		}
+		'tag':['office','student','highly preffered']
+	}
+]
+
+[
+	{
+		'product_id':'P004',
+		'product_name':'Notebook',
+		'category':'Stationary',
+		'unit_price':120,
+		'quantity':4,
+		'order_value':480
+	}
+]
+
+[
+	{
+		'product_id':'P010',
+		'product_name':'Desk',
+		'category':'Furniture',
+		'unit_price':22000,
+		'tag':['office','student',highly preffered']
+	}
+])
